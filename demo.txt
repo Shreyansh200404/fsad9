@@ -1,0 +1,23 @@
+npx create-react-app program9
+
+cd program9
+
+npm install axios
+Step 2 – Create the database (db.json)
+
+Open a new terminal in VS Code.
+npx json-server@0.17.4 --watch db.json --port 5000
+
+Our API URL is:
+http://localhost:5000/employees
+
+edit app.js  and app.cssx
+
+Terminal 1 – Backend
+npx json-server@0.17.4 --watch db.json --port 5000
+
+Terminal 2 – Frontend
+npm start
+
+excepted output 
+http://localhost:3000
